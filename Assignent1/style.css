@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+* body {
+  font-family: arial;
+  background-color: #e3e3ff;
+}
+.container {
+  margin: 20px;
+}
+.top_div {
+  height: 199px;
+  width: 98%;
+  /* background-color: #000; */
+  margin-top: 50px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 55px;
+  width: 55px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.logo img:hover {
+  cursor: pointer;
+  transform: rotate(15deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+}
+.text1 {
+  height: 331px;
+  width: 73vw;
+  /* background-color: #da3939; */
+  text-align: center;
+}
+
+.text1 img {
+  height: 30px;
+  width: 56px;
+  border-radius: 14px;
+}
+
+.text1 h1 {
+  width: 86vw;
+  /* text-align: center; */
+  letter-spacing: 12px;
+  color: #d00404;
+}
+.text4 h4 {
+  /* width: 261px;
+
+  margin-left: 550px;
+  font-size: 12px; */
+  font-size: 8px;
+  text-align: center;
+  width: 197px;
+  color: black;
+}
+.text4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.text4:hover {
+  text-decoration: underline;
+  text-shadow: 2px 2px 5px gray;
+  transform: rotate(-3deg) scale(1.2);
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+.text2 {
+  width: 100px;
+  height: 200px;
+  color: #ad4949;
+  font-size: 12px;
+  text-align: RIGHT;
+}
+.text2 h5:hover {
+  text-decoration: underline;
+  text-shadow: 2px 2px 5px gray;
+  transform: rotate(-3deg) scale(1.2);
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+.middle {
+  display: flex;
+  justify-content: space-between;
+  height: 40vh;
+}
+.middle img {
+  height: 168px;
+  width: 227px;
+  border-radius: 14px;
+}
+
+.right img {
+  height: 168px;
+  width: 227px;
+  border-radius: 14px;
+  box-shadow: 0px 0px 10px 0px #000;
+  transition: transform 0.3s ease;
+}
+
+.right img:hover {
+  box-shadow: 0px 0px 20px 0px #000;
+  cursor: pointer;
+  transform: scale(1.15);
+}
+.right {
+  width: 56vw;
+}
+.left h1 {
+  color: #ad4949;
+  font-size: 18px;
+}
+.left h1:hover {
+  text-decoration: underline;
+  text-shadow: 2px 2px 5px gray;
+  cursor: pointer;
+}
+.bottom {
+  display: flex;
+  justify-content: center;
+}
+.bottom h5 {
+  font-size: 8px;
+  text-align: center;
+  width: 197px;
+  color: black;
+}
+.bottom h5:hover {
+  text-decoration: underline;
+  text-shadow: 2px 2px 5px gray;
+  transform: rotate(-3deg) scale(1.2);
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+.text h1 {
+  color: #d00404;
+}
+.text span {
+  color: grey;
+}

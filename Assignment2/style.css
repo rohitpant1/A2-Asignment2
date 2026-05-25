@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+}
+.container {
+  /* margin: 20px; */
+  padding: 20px;
+  background-color: black;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  color: black;
+  height: fit-content;
+  text-decoration: none;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+}
+.navbar ul li a:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  color: rgb(251, 59, 41);
+}
+.navbar button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  height: fit-content;
+}
+.navbar button:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  background-color: rgb(251, 59, 41);
+}
+
+.navbar img {
+  height: 50px;
+  width: 83px;
+}
+.Middle_content h1 {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 100px;
+  letter-spacing: 10px;
+  color: white;
+}
+.middle_content2 {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.middle_content2 li:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+.middle_content2 ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  color: black;
+  height: fit-content;
+  text-decoration: none;
+}
+.middle_content2 li {
+  padding: 10px 20px;
+  background-color: #421c1c;
+  color: white;
+  border: none;
+  border-radius: 31px;
+  cursor: pointer;
+  height: fit-content;
+}
+.middle_content2 li a {
+  color: white;
+  text-decoration: none;
+}
+.middle_content2 .All {
+  background-color: rgb(251, 59, 41);
+  color: white;
+}
+.bottom_content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  height: 360px;
+}
+
+.image1 {
+  display: flex;
+  justify-content: center;
+  height: 233px;
+  width: 250px;
+  gap: 72px;
+}
+.image1 img {
+  height: 170px;
+  width: 227px;
+  border-radius: 14px;
+  box-shadow: 0px 0px 10px 0px #000;
+  transition: transform 0.3s ease;
+  object-view-box: inherit;
+}
+.photo {
+  border-radius: 10px;
+  border: 1px solid #ff6363;
+  box-shadow: 0px 0px 5px #f61f1f;
+  height: 287px;
+  color: white;
+  background-color: #1d0e0e;
+}
+.photo:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+.photo button {
+  padding: 10px 20px;
+  background-color: rgb(192, 3, 3);
+  color: white;
+  border: none;
+  border-radius: 31px;
+}
+.photo button:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+.photo h1 {
+  font-size: 21px;
+  padding: 1px;
+}
